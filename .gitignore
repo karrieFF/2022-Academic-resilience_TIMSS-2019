@@ -1,0 +1,23 @@
+# Data (TIMSS microdata is distributed by the IEA, not this repo)
+data/
+*.csv
+*.sav
+*.xlsx
+
+# Generated outputs
+*.dot
+tree.png
+test.txt
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
