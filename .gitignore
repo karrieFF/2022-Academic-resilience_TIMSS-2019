@@ -8,6 +8,7 @@ data/
 *.dot
 tree.png
 test.txt
+outputs/
 
 # Python / Jupyter
 __pycache__/
